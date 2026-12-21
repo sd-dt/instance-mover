@@ -2,7 +2,7 @@
 
 > **Minecraft 26.2 / Fabric client mod** — shows a GUI the first time you launch a modpack, letting you pick which player data to migrate from an **old instance** and merge it into the current one.
 
-[中文说明见下方](#中文说明) ｜ Author: **sd_dt** & **deepseek** ｜ License: **AGPL-3.0** ｜ Requires **Fabric Loader ≥ 0.19.5** + **Fabric API** ｜ Client-side only
+[中文说明见下方](#中文说明) ｜ Author: **sd_dt** & **deepseek** ｜ License: **MIT-NC** ｜ Requires **Fabric Loader ≥ 0.19.5** + **Fabric API** ｜ Client-side only
 
 ---
 
@@ -135,7 +135,7 @@ In-game self-test: add the JVM argument `-Dinstance_mover.selftest=true` and the
 
 - The migration list and all protection logic come from the author's earlier **MC实例数据转移工具 v1.1** (a Python + Tk tool);
 - Thanks to **deepseek** for the collaboration on this port;
-- Built in the [Fabric](https://fabricmc.net/) ecosystem under **AGPL-3.0** — redistributions must keep the full source and license.
+- Built in the [Fabric](https://fabricmc.net/) ecosystem under **MIT-NC** (MIT + No Claude) — redistributions must keep the copyright notice and license.
 
 ---
 
@@ -146,7 +146,7 @@ In-game self-test: add the JVM argument `-Dinstance_mover.selftest=true` and the
 
 本模组是把作者此前写的 Windows 小工具 **MC实例数据转移工具 v1.1**（Python + Tk）的完整逻辑，移植成**游戏内模组**：不需要外部程序、不需要手动改文件，进游戏点几下就搬完。
 
-作者：**sd_dt** 与 **deepseek** ｜ 许可：**AGPL-3.0** ｜ 需要 **Fabric Loader ≥ 0.19.5** + **Fabric API** ｜ 仅客户端
+作者：**sd_dt** 与 **deepseek** ｜ 许可：**MIT-NC** ｜ 需要 **Fabric Loader ≥ 0.19.5** + **Fabric API** ｜ 仅客户端
 
 ## 一、它解决什么问题
 
@@ -276,7 +276,7 @@ gradlew.bat build      # Windows
 
 - 迁移清单与全部保护逻辑来自作者此前的 **MC实例数据转移工具 v1.1**（Python + Tk 版本）；
 - 感谢 **deepseek** 在移植与实现过程中的协作；
-- 本项目在 [Fabric](https://fabricmc.net/) 生态下开发，遵循 **AGPL-3.0**，再分发请保留完整源码与许可。
+- 本项目在 [Fabric](https://fabricmc.net/) 生态下开发，遵循 **MIT-NC**（MIT + No Claude），再分发请保留版权与许可声明。
 
 ---
 
